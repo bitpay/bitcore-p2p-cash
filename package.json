@@ -60,7 +60,7 @@
     "url": "https://github.com/bitpay/bitcore-p2p.git"
   },
   "dependencies": {
-    "bitcore-lib-cash": "^0.17.0",
+    "bitcore-lib-cash": "^10.10.5",
     "bloom-filter": "^0.2.0",
     "buffers": "bitpay/node-buffers#v0.1.2-bitpay",
     "socks5-client": "^0.3.6"
@@ -69,7 +69,7 @@
     "bitcore-build": "git://github.com/bitpay/bitcore-build.git",
     "brfs": "^1.2.0",
     "chai": "~1.10.0",
-    "gulp": "^3.8.10",
+    "gulp": "^5.0.1",
     "sinon": "^1.12.2"
   },
   "license": "MIT"
